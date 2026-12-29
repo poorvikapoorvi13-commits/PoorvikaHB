@@ -1,0 +1,6 @@
+{
+  "name": "GramConnect – Local Skill Development and Employment Information Portal",
+  "description": "Full-stack rural skill development, training centre directory, employment search, and government schemes portal for Madalu, Arsikere, Hassan, Karnataka (573117).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
